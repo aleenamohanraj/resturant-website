@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resturant Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    
+   <section class="hero-section">
+   <div class="hero">
+    <nav>
+        <div class="navbar">
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+    </div>
+    </nav>
+            
+            <h1>Taste Voyage</h1>
+            <p>Travel the World Through food</p>
+            <a href="#menu"><button>View Menu</button></a>
+   </div> 
+   </section> 
+
+
+
+   <section class="about" id="about">
+    <div class="about-container">
+        <div class="about-image">
+            <img src="images/restaurant1.avif" alt="image">
+        </div>
+
+        <div class="about-text">
+             <h2 >About Taste Voyage</h2>
+             <p>Welcome to <strong>Taste Voyage</strong>, Where every dish is a journey of flavours and cultures. We are passionate about serving delicious food made from fresh ingredients and authentic recipes.</p>   
+               <p>At Taste Voyage, we offer a warm ambiance, friendly service, and a menu that caters to every taste. whether it's a casual meal or a special celebration, we strive to make every visit enjoyable</p> 
+        </div>
+    </div>
+   </section>
+
+
+
+   <div class="menu-section" id="menu">
+    <h1>Menu List</h1>
+   <div class="grid-section">
+       
+        <div class="grid">
+            <img src="images/food1.jpg" alt="food1">
+            <h3>PIZZA</h3>
+            <p>Cheesy delight with fresh topping</p>
+            <span>$15.99</span>
+        </div>
+        <div class="grid">
+            <img src="images/food2.avif" alt="food1">
+            <h3>BURGER</h3>
+            <p>Juicy chicken patty with lettuce & tomato</p>
+            <span>$10.99</span>
+        </div>
+        <div class="grid">
+            <img src="images/food3.jpg" alt="food1">
+            <h3>SUSHI</h3>
+            <p>Fresh salmon & avocado rolls</p>
+            <span>$15.99</span>
+        </div>
+        <div class="grid">
+            <img src="images/food4.avif" alt="food1">
+            <h3>PASTA</h3>
+            <p>Creamy Alfredo sauce with penne</p>
+            <span>$13.99</span>
+        </div>
+        <div class="grid">
+            <img src="images/food5.jpg" alt="food1">
+            <h3>SALAD</h3>
+            <p>Fresh greens with cherrt tomatoes</p>
+            <span>$8.99</span>
+        </div>
+        <div class="grid">
+            <img src="images/food6.avif" alt="food1">
+            <h3>ICE CREAM</h3>
+            <p>Delicious combo of 4 flavors</p>
+            <span>$5.99</span>
+        </div>
+        
+   </div>
+   </div>
+
+
+   <section class="form">
+    <div class="form-container">
+        <h2>Reservation form</h2>
+
+        <form>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">No. of Guest</label>
+                <input type="number" id="guest" min="1" max="10" placeholder="Enter guests" required>
+            </div>
+            <div class="btn">
+                <button type="submit">Reserve table</button>
+            </div>
+        </form>
+    </div>
+
+   </section>
+   
+
+
+   <footer class="footer" id="contact">
+    <div  class="footer-container">
+        <div class="footer-grid">
+            <h4>Resturant</h4>
+            <p>Mavoor Road, Calicut, Kerala</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Email: info@resturant.com</p>
+        </div>
+        <div class="footer-grid">
+            <h4>follow us</h4>
+            <div class="icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-grid">
+            &copy; 2026 Our resturant. All rights reserved
+        </div>
+    </div>
+   </footer>
+   
+</body>
+</html>

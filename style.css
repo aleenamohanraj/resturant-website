@@ -1,0 +1,274 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+
+    padding: 20px;
+}
+
+.nav-links {
+    color: aliceblue;
+    list-style: none;
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: antiquewhite;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    box-shadow: 0 0 15px #e1beb4;
+}
+
+
+.hero-section {
+    padding: 0px 20px;
+    
+}
+
+.hero {
+   
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(224, 179, 179);
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("images/image.avif");
+
+    
+}
+ 
+.hero button{
+    font-size: 15px;
+    background-color:bisque;
+    color: black;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+.hero button:hover {
+    background: #e1beb4;
+    border: none;
+    transition: 0.3s;
+    box-shadow: 5px 5px 5px rgb(185, 162, 134);
+}
+
+.about {
+    padding: 20px;
+    background-color: #fff;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    
+}
+
+.about-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.about-text {
+    height: 100%;
+    margin: 10px;
+    padding-left: 20px;
+    
+}
+
+.about-text h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    color: #555;
+}
+
+
+
+
+@media (max-width: 576px){
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.menu-section{
+    padding: 10px 5px;
+    color: brown;
+    text-align: center;
+}
+
+.grid-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    padding: 10px;
+}
+
+.grid {
+    background:  #fadfd7;
+    color: black;
+    font-size: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+.grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+@media (max-width: 992px) {
+    .grid-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px){
+    .grid-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form {
+    padding: 10px 5px;
+    display: flex;
+    justify-content: center;
+    background: #fff;
+}
+
+.form-container {
+    padding: 10px;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #efac98;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: brown;
+}
+
+.form-group{
+    display: flex;
+    margin: 10px;
+}
+
+.form-group label{
+    margin-right: 30px;
+    margin-bottom: 5px;
+    width: 100px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.form-group input:focus{
+    border-color: #efac98;
+    outline: none;
+    box-shadow: 0 0 5px #efac98;
+    
+}
+
+.btn {
+    text-align: center;
+}
+
+.form-container button{
+    padding: 10px;
+    
+    
+}
+
+.form-container button:hover{
+    border-radius: 5px;
+    border: none;
+    background-color: #efac98;
+    box-shadow: 0 0 5px #efac98;
+}
+
+
+
+.footer {
+    
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    padding: 20px;
+    background-color: #fadfd7
+}
+
+.footer-grid {
+    
+    color: black;
+    font-size: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+.icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+} 
+
+
+
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px){
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
